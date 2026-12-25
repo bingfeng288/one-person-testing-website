@@ -28,6 +28,16 @@ API = "http://data.zz.baidu.com/urls"
 VERIFY_CFG = ROOT / "baidu-verify.json"
 INDEX = ROOT / "index.html"
 
+
+def load_verify_codes():
+    if not VERIFY_CFG.exists():
+        return []
+    data = json.loads(VERIFY_CFG.read_text(encoding="utf-8"))
+    raw = data.get("metas", data.get("meta", []))
+    if isinstance(raw, str):
+        raw = [raw]
+    return [c for c in raw if isinstance(c, str) and re.fullmatch(r"[A-Za-z0-9_-]+", c)]
+
 ERRORS = {
     "site error": "站点未在百度搜索资源平台验证，先完成站点验证",
     "empty content": "提交的 URL 列表为空",
@@ -122,7 +132,7 @@ def check():
             failures.append(f"全站 JSON-LD 缺少 {t}")
 
     verify_file = any(re.match(r"baidu[._]verify", f.name, re.I) for f in ROOT.glob("*.html"))
-    verify_meta = bool(VERIFY_CFG.exists() and json.loads(VERIFY_CFG.read_text(encoding="utf-8")).get("meta"))
+    verify_meta = bool(load_verify_codes())
     print(f"百度站点验证：{'已配置' if (verify_file or verify_meta) else '未配置（需在百度搜索资源平台获取验证码）'}")
     print(f"页面数：{len(pages)}  sitemap URL 数：{len(urls)}  结构化数据类型：{', '.join(sorted(t for t in types if t))}")
     if failures:
@@ -145,13 +155,17 @@ def verify_file(filename, content):
 def verify_meta(code):
     if not re.fullmatch(r"[A-Za-z0-9_-]+", code):
         raise SystemExit("验证 code 不合法")
-    VERIFY_CFG.write_text(json.dumps({"meta": code}, ensure_ascii=False) + "\n", encoding="utf-8")
-    tag = f'<meta name="baidu-site-verification" content="{code}" />'
+    codes = load_verify_codes()
+    if code not in codes:
+        codes.append(code)
+    VERIFY_CFG.write_text(json.dumps({"metas": codes}, ensure_ascii=False) + "\n", encoding="utf-8")
+    tags = "\n".join(f'<meta name="baidu-site-verification" content="{c}" />' for c in codes)
     html = INDEX.read_text(encoding="utf-8")
     html = re.sub(r'<meta name="baidu-site-verification" content="[^"]*"\s*/?>\n?', "", html)
-    html = html.replace('<meta name="author"', tag + '\n<meta name="author"', 1)
+    html = html.replace('<meta name="author"', tags + '\n<meta name="author"', 1)
     INDEX.write_text(html, encoding="utf-8")
-    print(f"已在 {INDEX} 的 <head> 注入 {tag}，并写入 {VERIFY_CFG}；下次重跑构建脚本会自动保留该标签")
+    print(f"已在 {INDEX} 的 <head> 注入共 {len(codes)} 个验证标签：{', '.join(codes)}")
+    print(f"配置已写入 {VERIFY_CFG}；下次重跑构建脚本会自动保留全部标签")
 
 
 def push(token, days=7, all_urls=False, fastcrawl=False):
