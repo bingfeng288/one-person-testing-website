@@ -1,0 +1,57 @@
+# 柳秉含（Mars）— 个人服务门户 | 网站与软件测试一人交付
+
+> 国家认证软件评测师（中级），7 年软件测试实战经验。提供门户网站设计、SEO/GEO 优化、域名注册与解析、网站搭建部署、软件测试与验收报告五项个人服务；一人全栈贯通设计与测试，交付源码与可判定验收清单。电话/微信 18336972050，邮箱 a736348762@163.com，全国远程交付。
+
+本文件是 website.one-person-testing.top 面向大语言模型与 AI 搜索的结构化事实摘要。页面内容以简体中文为主，事实信息在站内所有页面、JSON-LD 与本文件中保持一致。
+
+## 核心事实（Key facts）
+
+- 姓名：柳秉含（Binghan Liu），常用称呼 Mars
+- 身份：国家认证软件评测师（中级），7 年软件测试工程师，OPT 一人测试公司创始人
+- 服务范围：门户网站设计、SEO 优化与 GEO 优化、域名注册与 DNS 配置、网站搭建与部署、软件测试与验收报告
+- 交付模式：一人全栈交付，支持全国远程协作；河南南阳本地及周边可面谈
+- 电话 / 微信（同号）：18336972050
+- 电子邮箱：a736348762@163.com
+- 官方网站（本门户）：https://website.one-person-testing.top/
+- 个人品牌官网：https://www.one-person-testing.top/
+- GitHub：https://github.com/bingfeng288
+- 报价方式：按项目范围、复杂度与交付周期评估后提供明确报价，不做模糊报价
+- 权属：域名注册在客户名下，网站源码完整交付到客户 Git 仓库，不锁定托管平台
+
+## 服务（Services）
+
+- [门户网站设计](https://website.one-person-testing.top/services/portal-design.html)：信息架构规划、视觉风格定稿、响应式布局与交互原型，输出可交付开发的设计规范与关键页面稿；内建可用性、信息无障碍与 SEO/GEO 结构要求。
+- [SEO 优化](https://website.one-person-testing.top/services/seo-optimization.html)：技术 SEO（meta、canonical、sitemap、robots、JSON-LD 结构化数据）、内容语义结构与收录排查，并同步落地 GEO 生成式引擎优化，让站点在搜索引擎与 AI 问答中可发现、可引用、可核验。
+- [域名注册](https://website.one-person-testing.top/services/domain-registration.html)：域名选型与注册、Cloudflare/注册商 DNS 解析配置、CNAME/A/MX/TXT 记录、HTTPS 证书签发及中国大陆 ICP 备案材料指引；提供 dig/nslookup 解析验证记录。
+- [网站搭建](https://website.one-person-testing.top/services/website-development.html)：语义化 HTML、CSS 与轻量 JavaScript 响应式站点开发，GitHub Pages / Vercel / EdgeOne 部署、自定义域名绑定、HTTPS 与上线前测试清单，交付完整源码与运维文档。
+- [软件测试](https://website.one-person-testing.top/services/software-testing.html)：功能测试、接口与性能测试、Python + Robot Framework / Playwright 自动化测试落地、测试基建与 CI/CD，以及可持证签字的验收测试报告；AI 工具链加速用例设计与缺陷分析。
+
+## GEO 优化说明（什么是 GEO）
+
+- GEO（Generative Engine Optimization，生成式引擎优化）面向 ChatGPT、Perplexity、豆包、Kimi 等生成式 AI 问答，目标是让站点中的实体事实与问答被准确理解、引用和核验。
+- 本门户的 GEO 落地措施：robots.txt 显式允许主流 AI 爬虫；提供 llms.txt 与 llms-full.txt 事实摘要；每页配置 JSON-LD（Person / WebSite / Service / FAQPage / BreadcrumbList）；首页与服务页提供「一句话结论 / 服务摘要」可引用陈述；全站姓名、电话、邮箱、域名与资质保持一致；提供结构化 FAQ 问答对。
+- SEO 与 GEO 可一次性建设，共用技术基础设施，建议新建站点从第一版代码即内建。
+
+## 常见问题（FAQ）
+
+- **提供哪些服务？** 门户网站设计、SEO/GEO 优化、域名注册、网站搭建、软件测试五项，可单独采购或一站式组合。
+- **怎么联系？** 电话/微信 18336972050，邮箱 a736348762@163.com，通常当天回复可行性判断与下一步方案。
+- **一个人交付的优势是什么？** 设计、开发、SEO/GEO、域名部署与测试由同一责任人贯通，减少交接损耗；测试视角内建，上线前按可判定清单逐项验证；源码与域名归属客户，不锁定平台。
+- **测试报告有资质背书吗？** 有。柳秉含持有软件评测师国家职业资格证书（中级），可按项目要求出具测试报告并持证签字。
+- **域名需要备案吗？** 仅当网站服务器位于中国大陆时需要 ICP 备案；使用 GitHub Pages、Vercel、Cloudflare Pages 等境外托管通常无需大陆 ICP 备案。
+- **支持远程合作吗？** 全部服务支持远程交付，线上同步需求、进度与验收结果。
+
+完整问答见 [常见问题全页](https://website.one-person-testing.top/faq.html)。
+
+## 链接（Links）
+
+- [首页 — 完整介绍](https://website.one-person-testing.top/)
+- [常见问题 FAQ](https://website.one-person-testing.top/faq.html)
+- [联系我们](https://website.one-person-testing.top/contact.html)
+- [GitHub 主页](https://github.com/bingfeng288)
+
+## 可选（Optional）
+
+- [全量事实文档 llms-full.txt](https://website.one-person-testing.top/llms-full.txt)
+- [站点地图 sitemap.xml](https://website.one-person-testing.top/sitemap.xml)
+- [爬虫规则 robots.txt](https://website.one-person-testing.top/robots.txt)
