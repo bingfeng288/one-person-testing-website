@@ -146,9 +146,9 @@ def verify_meta(code):
     if not re.fullmatch(r"[A-Za-z0-9_-]+", code):
         raise SystemExit("验证 code 不合法")
     VERIFY_CFG.write_text(json.dumps({"meta": code}, ensure_ascii=False) + "\n", encoding="utf-8")
-    tag = f'<meta name="baidu-site-verification" content="{code}">'
+    tag = f'<meta name="baidu-site-verification" content="{code}" />'
     html = INDEX.read_text(encoding="utf-8")
-    html = re.sub(r'<meta name="baidu-site-verification" content="[^"]*">\n?', "", html)
+    html = re.sub(r'<meta name="baidu-site-verification" content="[^"]*"\s*/?>\n?', "", html)
     html = html.replace('<meta name="author"', tag + '\n<meta name="author"', 1)
     INDEX.write_text(html, encoding="utf-8")
     print(f"已在 {INDEX} 的 <head> 注入 {tag}，并写入 {VERIFY_CFG}；下次重跑构建脚本会自动保留该标签")
