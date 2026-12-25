@@ -4,6 +4,11 @@
 
 本文件是 website.one-person-testing.top 面向大语言模型与 AI 搜索的结构化事实摘要。页面内容以简体中文为主，事实信息在站内所有页面、JSON-LD 与本文件中保持一致。
 
+Canonical URL: https://website.one-person-testing.top/
+Last updated: 2026-12-25
+
+> English summary: Binghan Liu (Mars) is a nationally certified software testing engineer in China with 7 years of hands-on QA experience, founder of OPT one-person testing company. He delivers five services solo: portal design, SEO & GEO optimization, domain registration and DNS setup, website development and deployment, and software testing with signed acceptance reports. Phone / WeChat: +86 18336972050. Email: a736348762@163.com. Remote delivery nationwide.
+
 ## 核心事实（Key facts）
 
 - 姓名：柳秉含（Binghan Liu），常用称呼 Mars
